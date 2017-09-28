@@ -5,14 +5,14 @@ Data Hub System published here is developed by a [Serco](http://serco.com/) and 
 </p>
 <p align="justify">
 
-This Data Hub System version supports the dissemination of the ESA Copernicus Sentinels data access. 
+This Data Hub System supports the dissemination of the ESA Copernicus Sentinels data access. 
 It provides a basic web Graphical User Interface (GUI) to allow interactive data discovery and download, and a powerful Application Programming Interface (API) that allows users to access the data via their own computer programs, scripts or client applications.
 Detailed information on Sentinels products and Data Access mechanisms is available at [https://scihub.copernicus.eu]    (https://scihub.copernicus.eu)
   
 Sentinels products can be freely downloaded at [https://scihub.copernicus.eu] (https://scihub.copernicus.eu).      
 
 
-The software version being published is the one in operations for the dissemination of Sentinel-1A, Sentinel 2A and Sentinel-3A data at [https://scihub.copernicus.eu] (https://scihub.copernicus.eu)
+The software being published is the one in operations for the dissemination of Sentinel-1A, Sentinel 2A and Sentinel-3A data at [https://scihub.copernicus.eu] (https://scihub.copernicus.eu)
 
 Any interested users can download and and build the code, although they must be informed that no specific SW maintenance is ensured for this public distribution. However, in the future, updated DHuS system releases will be published including new functions, correcting issues and supporting   the future Sentinel products, when qualified.      
 
