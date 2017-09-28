@@ -1,1 +1,0 @@
-[DHuS Administration Manual](http://sentineldatahub.github.io/DataHubSystem/documents/DHuS%20Administration%20Manual.pdf)
