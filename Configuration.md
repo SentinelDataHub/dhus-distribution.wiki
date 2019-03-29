@@ -24,6 +24,6 @@ b) Comment or delete the content of the following sections section, leaving the 
 # commented sections
 </sources>
 ```
-Dedicated DataStores (HFS or OpenStack) can be created at runtime via OData API to set the interface with the archive selected to store products. Please refer to Administration Manual for details.   
+Dedicated DataStores (HFS or OpenStack) can be created at runtime via OData API to set the interface with the archive selected to store products. Please refer to [Administration Manual](http://sentineldatahub.github.io/DataHubSystem/documents/DHuS%20Administration%20Manual_2.0.0.pdf) for details.       
 
  
